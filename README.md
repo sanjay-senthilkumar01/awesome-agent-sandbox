@@ -172,6 +172,7 @@ Hosted sandbox APIs and cloud computers. Most bill per second and expose an SDK;
 - [Tenki Sandbox](https://tenki.cloud/products/sandbox) - Disposable full Linux VMs for agent sessions, driven by Go, TypeScript, or Python SDKs and a CLI.
 - [shellbox](https://shellbox.dev/) - Instant Linux boxes over SSH for builders and AI agents, with duplication, scale-to-zero, and per-minute billing.
 - [BoxCompute](https://boxcompute.ai) - Full Linux VMs for agents on KubeVirt, reachable over MCP or an HTTP API, with live previews and a browser.
+- [Sandscale](https://sandscale.dev) - Hosted Firecracker microVMs, one per coding agent, with a remote MCP server, REST API and TypeScript SDK; billed per awake vCPU-hour, with a free plan.
 
 ## Isolation Technologies
 
